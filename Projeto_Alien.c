@@ -31,22 +31,23 @@ int main() {
         //Menu
         switch (num){
         case 1:
-            printf("Invertendo a mensagem...");
+            printf("Invertendo a mensagem...\n");
             break;
         case 2:
-            printf("Deslocando caracter...");
+            printf("Deslocando caracter...\n");
             break;
         case 3:
-            printf("Trocando pares e ímpares...");
+            printf("Trocando pares e ímpares...\n");
             break;
         case 4:
-            printf("Invertendo maiúsculas e minúsculas...");
+            printf("Invertendo maiúsculas e minúsculas...\n");
             break;
         case 5:
-            printf("Rotacionar mensagem");
+            printf("Rotacionando mensagem...\n");
             break;
         case 6:
-            printf("Trocar metades");
+            printf("Trocar metades...\n");
+            break;
         case 0:
         default:
             execute = 0;
